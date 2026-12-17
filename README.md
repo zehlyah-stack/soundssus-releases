@@ -44,7 +44,7 @@ Sounds Sus updates itself, and new card packs show up on their own.
    - `clues`: 3 to 6, most suggestive first, most obvious last. Only the last clue may contain the answer.
    - Card ids must be unique across all packs, so prefix them (`vd-…`).
 2. Add it to `packs/index.json`: `{ "id": "valentines", "version": 1 }`.
-3. Check it from the Sounds Sus project: `npm run check-pack ../SoundsSus/releases-repo/packs/valentines.json`
+3. Check it from the Sounds Sus project: `npm run check-pack ../soundssus-releases/packs/valentines.json`
 4. Commit and push. Every Sounds Sus picks it up at its next launch (or with "↻ Check for new card packs").
 
 To fix a pack: edit it, bump `version` in **both** the pack and index.json, push.
