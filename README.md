@@ -28,10 +28,9 @@ Sounds Sus updates itself, and new card packs show up on their own.
          "spice": 2,
          "emoji": "🍫",
          "clues": [
-           "You never know what you're going to get inside.",
-           "Everyone pokes the bottoms to find the creamy ones.",
-           "It comes in a heart shape.",
-           "Valentine's Day candy."
+           "You never know what you're getting inside.",
+           "Everyone pokes the bottoms looking for the creamy ones.",
+           "Some are nutty, some are soft, all of them are sweet."
          ]
        }
      ]
@@ -41,7 +40,8 @@ Sounds Sus updates itself, and new card packs show up on their own.
      already count).
    - `kind`: shown from the start ("thing", "food", "job", "place", "something you do"…).
    - `spice`: 1 Blushing, 2 Cheeky, 3 Scandalous. Players pick which levels to play.
-   - `clues`: 3 to 6, most suggestive first, most obvious last. Only the last clue may contain the answer.
+   - `clues`: exactly 3, all filthy-sounding and vague (each should fit lots of things). The `kind` shows up
+     with clue 3 as the only hint. No clue may contain the answer.
    - Card ids must be unique across all packs, so prefix them (`vd-…`).
 2. Add it to `packs/index.json`: `{ "id": "valentines", "version": 1 }`.
 3. Check it from the Sounds Sus project: `npm run check-pack ../soundssus-releases/packs/valentines.json`
